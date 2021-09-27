@@ -1,0 +1,26 @@
+There are currently four types of fill options for GUI settings.
+
+### Block
+This will use the first item in the selection of fill items and fill every slot with it.
+
+As seen in the image below:
+
+
+
+### Alternating
+This will fill each odd numbered slot with the first item in the selection, and then each even numbered slot with the second item in the selection.
+
+As seen in the image below:
+
+
+### Checkered
+This will do a checkered pattern using the first two items in the selection.
+
+As seen in the image below:
+
+### Custom
+This will fill each slot with each item in the item selection in the order provided. 
+
+As shown in the image below:
+
+
