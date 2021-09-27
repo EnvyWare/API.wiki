@@ -18,6 +18,8 @@ This will do a checkered pattern using the first two items in the selection.
 
 As seen in the image below:
 
+![CHECKERED GUI](https://i.gyazo.com/89733f186be5d2d2a1c516321ed2fbb3.png)
+
 ### Custom
 This will fill each slot with each item in the item selection in the order provided. 
 
