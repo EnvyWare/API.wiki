@@ -12,6 +12,7 @@ This will fill each odd numbered slot with the first item in the selection, and 
 
 As seen in the image below:
 
+![ALTERNATING](https://i.gyazo.com/64a557a3167bccf722ff40d79c22273f.png)
 
 ### Checkered
 This will do a checkered pattern using the first two items in the selection.
