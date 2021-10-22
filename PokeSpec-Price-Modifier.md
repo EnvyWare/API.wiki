@@ -19,7 +19,7 @@ The algorithm goes through each section of the price-modifiers config section an
 In the above example, assuming the Pokemon is a shiny ditto, the value would be `$40,000`.
 
 The mathematical operators are:
-* `+`, `add`, `addition`
-* `-`, `subtract`, `subtraction`
-* `*`, `multiply`, `multiplication`
-* `/`, `divide`, `division`
+* `+` - addition
+* `-` - subtraction
+* `*` - multiplication
+* `/` - division
