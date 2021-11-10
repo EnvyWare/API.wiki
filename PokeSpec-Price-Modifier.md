@@ -4,11 +4,13 @@ To modify the price of a Pokemon based on the spec you can use the following sys
 price-modifiers:
     example:
         spec: shiny:1
+        required-permission: '' # The permission required for this boost to apply - leave blank for it to be applied to everyone
         min-price:
             type: '*'
             value: 2.0
     example2:
         spec: ditto
+        required-permission: '' # The permission required for this boost to apply - leave blank for it to be applied to everyone
         min-price:
             type: '+'
             value: 20000.0
